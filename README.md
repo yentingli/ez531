@@ -21,7 +21,7 @@
 
 ## 使用方法
 
-1. 開啟 `index.html` 檔案
+1. 從 [GitHub 原始碼倉庫](https://github.com/yentingli/ez531) 下載專案，在瀏覽器開啟 `index.html`
 2. 輸入四個動作的 1RM（一次最大重量，單位：公斤）
 3. 選擇 Training Max 版本（寬鬆 90% 或嚴格 95%）
 4. （可選）調整容忍度設定（預設 1 kg）
